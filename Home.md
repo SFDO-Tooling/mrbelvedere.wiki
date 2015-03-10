@@ -2,4 +2,4 @@ Welcome to the mrbelvedere wiki!
 
 # Specifications
 
-* [[Contribution Management|Specification:Contribution-Management]]
+* [[Contribution Management|Specification:-Contribution-Management]]
